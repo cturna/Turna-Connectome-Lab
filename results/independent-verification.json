@@ -1,0 +1,32 @@
+[
+  {
+    "id": "worm-l1",
+    "digest": "36a571d428f90518",
+    "spikes": 2834,
+    "exact_reference": true
+  },
+  {
+    "id": "worm-adult",
+    "digest": "da36c43743547a1",
+    "spikes": 2717,
+    "exact_reference": true
+  },
+  {
+    "id": "ciona",
+    "digest": "84b34683c3224165",
+    "spikes": 832,
+    "exact_reference": true
+  },
+  {
+    "id": "platynereis",
+    "digest": "95800ff93bafc3e9",
+    "spikes": 6773,
+    "exact_reference": true
+  },
+  {
+    "id": "fly-larva",
+    "digest": "d000b8d119726734",
+    "spikes": 1135,
+    "exact_reference": true
+  }
+]

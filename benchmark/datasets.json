@@ -1,0 +1,99 @@
+{
+  "datasets": [
+    {
+      "id": "worm-l1",
+      "label": "C. elegans \u00b7 L1",
+      "organism": "Caenorhabditis elegans",
+      "study": "Witvliet et al., Nature 2021",
+      "doi": "https://doi.org/10.1038/s41586-021-03778-8",
+      "url": "https://raw.githubusercontent.com/dwitvliet/nature2021/0646af9d25896ae660f97d462eab2d67282f5625/data/synapses/Dataset1_synapses.json",
+      "file": "Dataset1_synapses.json",
+      "sha256": "d0a9b31c23b9c187e89c01e6b4b8b2a70e235a51fa8593d4af16e16123c0d3eb",
+      "kind": "worm-json",
+      "scope": "Published L1 sample's chemical synapse records, including participating non-neuronal labels where present; not a whole animal graph."
+    },
+    {
+      "id": "worm-adult",
+      "label": "C. elegans \u00b7 adult",
+      "organism": "Caenorhabditis elegans",
+      "study": "Witvliet et al., Nature 2021",
+      "doi": "https://doi.org/10.1038/s41586-021-03778-8",
+      "url": "https://raw.githubusercontent.com/dwitvliet/nature2021/0646af9d25896ae660f97d462eab2d67282f5625/data/synapses/Dataset7_synapses.json",
+      "file": "Dataset7_synapses.json",
+      "sha256": "4d8d1ad47c6c986f7c6dac5d6ef16a6065afe805255c92d02885a0bb78be6228",
+      "kind": "worm-json",
+      "scope": "Adult dataset 7 chemical-synapse records (not electrical junctions); participating labels only, not a whole animal graph."
+    },
+    {
+      "id": "ciona",
+      "label": "Ciona \u00b7 larva",
+      "organism": "Ciona intestinalis",
+      "study": "Ryan et al., eLife 2016; comparative matrix from Veraszt\u00f3 et al.",
+      "doi": "https://doi.org/10.7554/eLife.16962",
+      "url": "https://raw.githubusercontent.com/JekelyLab/Platynereis_3D_connectome_2024/ab75029040b8dba768d4c2cbdb26423aec59ae4a/source_data/Ryan_et_al_Ciona_matrix.txt",
+      "file": "Ryan_et_al_Ciona_matrix.txt",
+      "sha256": "2a1c82524e91d2088620758a794e112701058d7b0ca89b51164bf0d70003507b",
+      "kind": "binary-matrix",
+      "scope": "Published comparative matrix; union of row and column labels, including non-neuronal cells. Nonzero values binarized, not synapse counts; row to column convention."
+    },
+    {
+      "id": "platynereis",
+      "label": "Platynereis \u00b7 larva",
+      "organism": "Platynereis dumerilii",
+      "study": "Veraszt\u00f3, Jasek et al., eLife 2025",
+      "doi": "https://doi.org/10.7554/eLife.97964",
+      "url": "https://raw.githubusercontent.com/JekelyLab/Platynereis_3D_connectome_2024/ab75029040b8dba768d4c2cbdb26423aec59ae4a/data/full_connectome_graph.gexf",
+      "file": "full_connectome_graph.gexf",
+      "sha256": "1a381554f8e70c5c1fa410334d6b6e2ac1184819f53b82c0a6e75a21ec21463b",
+      "kind": "gexf",
+      "scope": "Published directed structural graph export. Nodes may contain neurons, effectors and fragments; not the paper's >9000 annotated cells. Export-specific weights."
+    },
+    {
+      "id": "fly-larva",
+      "label": "Drosophila \u00b7 larva",
+      "organism": "Drosophila melanogaster",
+      "study": "Winding et al., Science 2023",
+      "doi": "https://doi.org/10.1126/science.add9330",
+      "url": "https://raw.githubusercontent.com/brain-networks/larval-drosophila-connectome/15e065f5c29f08c96ccd64ea8fe0f51510629009/Supplementary-Data-S1.zip",
+      "file": "Supplementary-Data-S1.zip",
+      "sha256": "8c1f43809ed5d527ba61b154e377cc21da26383a75eda8aab85ce05607a72a4c",
+      "kind": "fly-matrix",
+      "scope": "Actual all-all supplementary matrix (2,952 nodes), not all 3,016 paper neurons."
+    }
+  ],
+  "planned": [
+    {
+      "id": "fly-adult",
+      "organism": "Adult Drosophila",
+      "source": "https://codex.flywire.ai/",
+      "doi": "https://doi.org/10.1038/s41586-024-07558-y",
+      "status": "Official FlyWire v783 connection export; local CSV import path, no full graph benchmark yet."
+    },
+    {
+      "id": "male-cns",
+      "organism": "Adult male Drosophila CNS",
+      "source": "https://male-cns.janelia.org/download/",
+      "status": "MaleCNS v1.0; official Feather weights and annotations. Bounded local import planned."
+    },
+    {
+      "id": "fish1",
+      "organism": "Danio rerio \u00b7 larval zebrafish",
+      "source": "https://fish1-release.storage.googleapis.com/index.html",
+      "status": "Fish1 EM and LM research volume; 187,053 cell bodies across brain/spinal cord/ganglia. Requires explicit connectivity export; not 187,053 confirmed neurons."
+    },
+    {
+      "id": "mouse-microns",
+      "organism": "Mus musculus \u00b7 visual cortex",
+      "source": "https://www.microns-explorer.org/",
+      "doi": "https://doi.org/10.1038/s41586-025-08790-w",
+      "status": "Approximately 500 million synapses within a partial cortex; query a versioned subset through the published data tooling; not downloaded."
+    },
+    {
+      "id": "human-h01",
+      "organism": "Homo sapiens \u00b7 temporal cortex",
+      "source": "https://h01-release.storage.googleapis.com/",
+      "doi": "https://doi.org/10.1126/science.adk4858",
+      "status": "About 150 million synapses in a 1 mm\u00b3 fragment; export a bounded circuit, not downloaded."
+    }
+  ]
+}
